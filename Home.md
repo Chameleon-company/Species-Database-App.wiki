@@ -1,4 +1,4 @@
-# Rai Matak Project Wiki
+# Species-Database-App Wiki
 ## Welcome Future Cohorts
 
 Welcome to the Rai Matak Project Wiki — your central hub for understanding, maintaining, and extending this project.

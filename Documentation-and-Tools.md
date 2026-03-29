@@ -38,4 +38,4 @@ One of them is to use Clockify:
 * Extension in Chrome
 * Desktop app
 Team leader or co-lead to create the project timesheet in Clockify and then invite everyone.
-## Note: Desktop app has the ability to keep track of anything you do in your computer and select what you want to pass into the timesheet, simplifying the procedure of writing the evidence.
+### Note: Desktop app has the ability to keep track of anything you do in your computer and select what you want to pass into the timesheet, simplifying the procedure of writing the evidence.

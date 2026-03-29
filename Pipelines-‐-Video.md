@@ -48,4 +48,4 @@ In my example the original videos:
 
 From 5.85GB exported as 619MB.
 ### Note: As I do not have the permission to create a folder in the shared google drive from Product Owner, I will share it from another location. 
-The link will be in the Assets in OneNote.
+The link is in the Assets in OneNote.

@@ -31,3 +31,11 @@
 * Talk with the team leader before marking it complete
 * If HD is the target, jump into as many tasks as possible and create evidence of a high volume of deliverables
 * Make sure quality is high too
+
+## Clockify
+To keep track of the time used for the project use any time tracking technique
+One of them is to use Clockify:
+* Extension in Chrome
+* Desktop app
+Team leader or co-lead to create the project timesheet in Clockify and then invite everyone.
+## Note: Desktop app has the ability to keep track of anything you do in your computer and select what you want to pass into the timesheet, simplifying the procedure of writing the evidence.

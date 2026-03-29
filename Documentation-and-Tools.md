@@ -1,0 +1,33 @@
+# Starting with this project
+
+### ### Step by Step
+
+## OneNote Documentation:
+* Open the OneNote Documentation from the Chameleon Team and the channel Species Database App.
+* Create a new section and name it with your Trimester and Year.
+* Copy the pages you need from the previous Trimester Sections.
+* Update the  Organogram section with your team names and roles.
+* Update the Chameleon-Org-Chart.vsdx (Visio diagram)
+* Update the leadership team table
+
+## GitHub
+* * Make sure all team members have access to the repo
+* Create Branches for each sub-team, if existing doesn't cover your cohort's needs
+* Make the sub-team leader approver for each branch's contributions
+* Project Members should fork
+* After branch managers (sub-team leaders) approve, the final merge to main needs approval from the Team Leader and/or Co-Team Leader.
+* You can add one more layer, with someone approving all branch contributions further before reach final merge.
+
+## Project Owner meeting
+* Team leader to start with a meeting with the Project Owner and confirm the list of deliverables for this cohort-Trimester.
+* Those deliverables need to translate to tasks for each sub-team in Planner
+* The sub-team leaders can break those tasks into the necessary steps/tasks in the planner
+* Sub-team members can go and grab a task and finish it
+* Inform their team leader about completion and for approval if GitHub was involved
+
+## Planner
+* Open the Planner from the Chameleon Team and the channel Species Database App.
+* Assign a task to you and mark it as in progress and complete when ready
+* Talk with the team leader before marking it complete
+* If HD is the target, jump into as many tasks as possible and create evidence of a high volume of deliverables
+* Make sure quality is high too

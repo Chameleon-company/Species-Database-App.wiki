@@ -46,4 +46,4 @@ The path of the DB file is shared with Project Officers Michelle, Morgain, and J
 Team Leader to ask for access and further share with Sub-team leaders.
 Use ninite.com to download and install KeePass to access and manage the DB.
 Master Password is shared with Project Officers.
-### Note: Following the [least privilege principle](https://en.wikipedia.org/wiki/Principle_of_least_privilege)
+### Note: Follow the [least privilege principle](https://en.wikipedia.org/wiki/Principle_of_least_privilege)

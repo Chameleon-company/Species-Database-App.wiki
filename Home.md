@@ -25,7 +25,7 @@ This Wiki must NOT contain any sensitive information, including:
 
 If you need to work with secrets:
 * Use environment variables (.env files)
-* Store them securely using approved tools (e.g., secret managers)
+* Store them securely using approved tools (e.g., Password/credential managers)
 * Follow the [Principle of Least Privellege](https://en.wikipedia.org/wiki/Principle_of_least_privilege) (PoLP)
 
 ### How to Use This Wiki

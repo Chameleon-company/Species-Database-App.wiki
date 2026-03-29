@@ -44,6 +44,6 @@ Team leader or co-lead to create the project timesheet in Clockify and then invi
 * The central location/solution to keep all the credentials for the project is an encrypted DB protected by a master password.
 * The path of the DB file is shared with Project Officers Michelle, Morgain, and Jess.
 * Team Leader to ask for access and further share with Sub-team leaders.
-* Use [ninite.com](https://ninite.com/) to download and install KeePass to access and manage the DB.
+* Use [ninite.com](https://ninite.com/) to download and install **KeePass **to access and manage the DB.
 * Master Password is shared with Project Officers.
 ### Note: Follow the [least privilege principle](https://en.wikipedia.org/wiki/Principle_of_least_privilege)

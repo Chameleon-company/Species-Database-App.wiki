@@ -70,4 +70,4 @@ This project is part of an ongoing learning journey. Each cohort builds on the w
 
 Good documentation is just as valuable as good code.
 
-Good luck, and build something great 🚀
+Good luck, and build something great.

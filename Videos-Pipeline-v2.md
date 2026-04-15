@@ -1,7 +1,8 @@
 ### Video Processing & Upload Pipeline
 
 [fix_videos.py](https://github.com/user-attachments/files/26735003/fix_videos.py)
-[uploadvideos.py](https://github.com/user-attachments/files/26734994/uploadvideos.py)
+[uploadvideos.py](https://github.com/user-attachments/files/26735188/uploadvideos.py)
+
 
 This page contains **two** Python scripts used to prepare and upload germination tutorial videos
 to Supabase Storage for the Species Database App.
@@ -24,7 +25,7 @@ python fix_videos.py
 
 ### uploadvideos.py
 Uploads all .mp4 files from the **./fixed/** folder to the Supabase Storage media bucket. It first
-deletes any existing files in the bucket to ensure a clean upload, then uploads each video and
+deletes any existing files with the same name in the bucket to ensure a clean upload, then uploads each video and
 prints the public URL. **All URLs are saved to urls.txt at the end.**
 These URLs are then manually registered in the media table via the admin dashboard, linking
 each video to its corresponding species record.

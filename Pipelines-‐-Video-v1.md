@@ -18,7 +18,8 @@ Confirm you have the executable in the following path: C:\ffmpeg\bin\ffmpeg.exe
 
 ### Powershell script
 * Save the following PowerShell script in a .ps1 file 
-* Use folder names **videos_samples** for the downloaded videos and **Production_Ready_Videos** for the final product.
+* Create two folders inside the working directory, and
+** Use folder names **videos_samples** for the downloaded videos and **Production_Ready_Videos** for the final product.
 
 `# Path to ffmpeg`
 `$ffmpeg = "C:\ffmpeg\bin\ffmpeg.exe"`

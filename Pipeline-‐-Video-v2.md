@@ -1,7 +1,7 @@
 ### Video Processing & Upload Pipeline
 
 [fix_videos.py](https://github.com/user-attachments/files/26735003/fix_videos.py)
-[uploadvideos.py](https://github.com/user-attachments/files/26735188/uploadvideos.py)
+[uploadvideos.py](https://github.com/user-attachments/files/27620491/uploadvideos.py)
 
 
 This page contains **two** Python scripts used to prepare and upload germination tutorial videos
@@ -17,7 +17,8 @@ The script resizes all videos to 480p, applies compression, and adds the -movfla
 so videos begin streaming in the browser before fully downloading. **Output files are saved to a**
 **./fixed/ subfolder.**
 
-## Requirements: ffmpeg installed and available in PATH
+## Requirements
+: ffmpeg installed and available in PATH
 winget install --id Gyan.FFmpeg
 
 Run:

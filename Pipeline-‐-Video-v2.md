@@ -1,5 +1,4 @@
-### Video Processing & Upload Pipeline
-
+### Video Processing
 [fix_videos.py](https://github.com/user-attachments/files/26735003/fix_videos.py)
 
 This page contains a Python script used to prepare and upload germination tutorial videos
